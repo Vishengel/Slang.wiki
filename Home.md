@@ -5,4 +5,4 @@ Welcome to the Slang wiki!
  * implement a class GameLogger that handles logging of the game state, generated inputs and other relevant information;
  * moar AI bots;
 
-**Long-term ideas:
+## Long-term ideas:
